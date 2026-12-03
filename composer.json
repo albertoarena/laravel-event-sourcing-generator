@@ -42,7 +42,7 @@
         "jaschilz/php-coverage-badger": "^2.0",
         "larastan/larastan": "^3.0",
         "laravel/pint": "^1.1",
-        "orchestra/testbench": "^9.0 || ^10.0 || ^11.0",
+        "orchestra/testbench": "^10.0 || ^11.0",
         "php-mock/php-mock-mockery": "^1.4",
         "phpstan/phpstan": "^2.0",
         "phpunit/phpunit": "^11.4 || ^12.0"

@@ -78,7 +78,7 @@ Namespace and root folder are customizable via `--namespace` and `--root` option
 ## Dependencies
 
 - PHP 8.3, 8.4 or 8.5
-- Laravel 11.x (deprecated) / 12.x / 13.x (Testbench `^9 || ^10 || ^11`)
+- Laravel 12.x / 13.x (Testbench `^10 || ^11`)
 - Spatie Laravel Event Sourcing 7.x
 - nikic/php-parser for migration parsing
 - `Domain\Support\Pipeline` (in-package) for the left-to-right pipeline used in stub replacement and column-type mapping
