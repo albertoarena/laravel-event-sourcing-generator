@@ -36,7 +36,6 @@ composer require albertoarena/laravel-event-sourcing-generator
 
 | Laravel | PHP | Testbench |
 | --- | --- | --- |
-| 11.x (deprecated) | 8.3, 8.4 | 9.x |
 | 12.x | 8.3, 8.4, 8.5 | 10.x |
 | 13.x | 8.3, 8.4, 8.5 | 11.x |
 

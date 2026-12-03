@@ -6,6 +6,7 @@ All notable changes to `laravel-event-sorucing-generator` will be documented in 
 
 ### What's Changed
 
+* Chore: drop Laravel 11 (deprecated since v1.1.0) from the test matrix and `orchestra/testbench ^9` from `require-dev`. Laravel 11 security support ended in March 2026 and Composer now refuses to install any 11.x release because of unpatched security advisories, so the Laravel 11 jobs could no longer even install dependencies. Supported and tested: Laravel 12.x and 13.x. The runtime `illuminate/*` constraints are unchanged, so installs on Laravel 11 are not blocked, only untested and unsupported
 * Security (docs site only): consolidate eight separate Dependabot pull requests into a single lockfile resolution, clearing all 20 open advisories against the Astro website, including a critical Astro RCE via AVIF image optimization (fixed in 7.2.8) and 13 `undici` alerts (fixed in 8.10.2). Two of those advisories had no working fix among the open pull requests: `devalue` 5.9.2 had been overtaken by a widened advisory range (`<= 5.9.2`), and `http-cache-semantics` had no pull request at all. `website/` is excluded from the Composer `dist` and is never installed by consumers
 * Chore: group Dependabot **security** updates per ecosystem with `applies-to: security-updates`. Version updates and security updates are separate flows and only the former was grouped, which is why eight advisories opened eight pull requests against the same lock file, each forcing a rebase of the others
 * Chore: pin the Dependabot schedule to Monday 06:00 `Europe/Rome`, lower `open-pull-requests-limit` to 5 (3 for Actions), move Actions to a monthly interval, and label each ecosystem
@@ -24,7 +25,7 @@ All notable changes to `laravel-event-sorucing-generator` will be documented in 
 
 Known: the grouped Composer update again resolved Symfony down to the 7.4 LTS line, as in v1.1.3. Symfony 8.x requires PHP `>=8.4.1` while Dependabot resolves against the `^8.3` floor, so this recurs on every grouped update; a `config.platform.php` pin would hold the lock at Symfony 8 but would break the PHP 8.3 leg of the test matrix, which runs `composer update` rather than `composer install`.
 
-No runtime code changed: `src/`, `config/` and the `composer.json` constraints are identical to v1.1.3. The only change to the Composer `dist` archive is punctuation in `README.md`, so there is nothing here for consumers to upgrade to.
+No runtime code changed: `src/`, `config/` and the `composer.json` `require` constraints are identical to v1.1.3. The changes to the Composer `dist` archive are the dropped `orchestra/testbench ^9` in `require-dev`, the Laravel 11 row removed from the README compatibility table, and punctuation in `README.md`.
 
 **Full Changelog**: https://github.com/albertoarena/laravel-event-sourcing-generator/compare/v1.1.3...main
 

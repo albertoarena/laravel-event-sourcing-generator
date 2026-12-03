@@ -12,7 +12,7 @@ Before contributing, make sure your environment matches the versions this packag
 
 - PHP 8.3, 8.4 or 8.5
 - Composer 2.x
-- Laravel 11.x (deprecated), 12.x or 13.x (pulled transitively via Orchestra Testbench `^9 || ^10 || ^11`)
+- Laravel 12.x or 13.x (pulled transitively via Orchestra Testbench `^10 || ^11`)
 - Spatie Laravel Event Sourcing 7.x
 
 ## Local setup
