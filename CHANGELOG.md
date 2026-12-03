@@ -20,6 +20,10 @@ All notable changes to `laravel-event-sorucing-generator` will be documented in 
 * Security (docs site only): bump `undici` to 8.12.3 and `zod` to 4.6.7, clearing four advisories (two high), with `vite` 8.3.5 and `rolldown` 1.2.15 alongside. `website/` is excluded from the Composer `dist` and is never installed by consumers
 * Chore(deps): bump `@astrojs/starlight` to 0.42.6 and `astro` to 7.3.8 (docs site only); `astro` no longer depends on `esbuild`, which drops it from the lock file
 * Chore(deps): bump `larastan/larastan` to 3.13.1 and `phpstan/phpstan` to 2.3.2, which also moved `laravel/framework` to 13.38 in the lock file (dev-only). Verified locally because CI does not run PHPStan: no errors, all 83 tests pass
+* Security: bump `laravel/framework` to 13.45.0 and `symfony/serializer` to 7.4.25, with the rest of the Symfony 7.4 line, `guzzlehttp/guzzle` 8.6.2 and `league/commonmark` 2.10.11 alongside, clearing six advisories (one high: the Symfony Serializer building `UploadedFile` objects from request data). Dev-only; `composer.lock` is excluded from the Composer `dist`
+* Chore(deps): bump `larastan/larastan` to 3.15.0, `laravel/pint` to 1.32.3 and `phpstan/phpstan` to 2.3.7 (dev-only). Verified locally because CI does not run PHPStan: no errors, all 83 tests pass
+* Security (docs site only): bump `astro` to 7.4.14, clearing two advisories (one medium, one low). `website/` is excluded from the Composer `dist` and is never installed by consumers
+* CI: bump `shivammathur/setup-php` to 2.40.0 and `actions/setup-node` to 7.1.0 (SHA-pinned)
 * Docs: ban em-dashes across the README, docs site and contributor guides, fixing the generated reference pages at their source in `bin/docs-sync.php`
 * Docs: add a square project logo (`art/logo.svg`, `art/logo.png`) for project listings
 
