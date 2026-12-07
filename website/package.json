@@ -11,8 +11,8 @@
     "cover": "node scripts/make-cover.mjs"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.6",
+    "@astrojs/starlight": "^0.43.2",
     "astro": "^7.4.14",
-    "sharp": "^0.35.4"
+    "sharp": "^0.35.6"
   }
 }
