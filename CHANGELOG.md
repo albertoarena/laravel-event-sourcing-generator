@@ -24,6 +24,11 @@ All notable changes to `laravel-event-sorucing-generator` will be documented in 
 * Chore(deps): bump `larastan/larastan` to 3.15.0, `laravel/pint` to 1.32.3 and `phpstan/phpstan` to 2.3.7 (dev-only). Verified locally because CI does not run PHPStan: no errors, all 83 tests pass
 * Security (docs site only): bump `astro` to 7.4.14, clearing two advisories (one medium, one low). `website/` is excluded from the Composer `dist` and is never installed by consumers
 * CI: bump `shivammathur/setup-php` to 2.40.0 and `actions/setup-node` to 7.1.0 (SHA-pinned)
+* Chore: move the Composer and npm Dependabot schedules from weekly to monthly, matching GitHub Actions, and drop the now unused `day`, `time` and `timezone` keys. Grouping, the security groups and the 7 day cooldown are unchanged; security updates still open as advisories land
+* Security (docs site only): bump `postcss-selector-parser` to 7.2.1, which also drops `cssesc` from the lock file. `website/` is excluded from the Composer `dist` and is never installed by consumers
+* Chore(deps): bump `@astrojs/starlight` to 0.43.3, `astro` to 7.5.2 and `sharp` to 0.35.6 (docs site only)
+* CI: bump `shivammathur/setup-php` to 2.41.0, `actions/setup-node` to 7.2.0 and `actions/upload-pages-artifact` to 5.0.1 (SHA-pinned)
+* Chore(deps): bump `nikic/php-parser` to 5.10.0, `larastan/larastan` to 3.16.0, `laravel/pint` to 1.33.0, `orchestra/testbench` to 11.5.0, `phpstan/phpstan` to 2.4.1 and `phpunit/phpunit` to 12.5.51, with `laravel/framework` 13.49.0 and the rest of the Symfony 7.4 line alongside (dev-only; `composer.lock` is excluded from the Composer `dist`). Verified locally because CI does not run PHPStan: no errors, all 83 tests pass
 * Docs: ban em-dashes across the README, docs site and contributor guides, fixing the generated reference pages at their source in `bin/docs-sync.php`
 * Docs: add a square project logo (`art/logo.svg`, `art/logo.png`) for project listings
 
