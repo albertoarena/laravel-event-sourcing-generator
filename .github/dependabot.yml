@@ -8,10 +8,7 @@ updates:
   - package-ecosystem: "composer"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "06:00"
-      timezone: "Europe/Rome"
+      interval: "monthly"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -21,7 +18,7 @@ updates:
     commit-message:
       prefix: "Chore(deps)"
     groups:
-      # One PR a week for routine bumps, so a quiet period does not accumulate
+      # One PR a month for routine bumps, so a quiet period does not accumulate
       # a pile of individually stale PRs. Majors stay separate for review.
       composer-minor-patch:
         patterns:
@@ -45,10 +42,7 @@ updates:
   - package-ecosystem: "npm"
     directory: "/website"
     schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "06:00"
-      timezone: "Europe/Rome"
+      interval: "monthly"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -77,7 +71,6 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
-      timezone: "Europe/Rome"
     open-pull-requests-limit: 3
     labels:
       - "dependencies"
